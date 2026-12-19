@@ -1,9 +1,9 @@
 ---
 name: troubleshoot
-description: Find out why a Small Field app is broken and fix it. Use when a deploy or release failed, the app shows errors or does not load, the user wants logs or the app's status, or needs to put the app in maintenance or roll back.
+description: Find out why an app on Small Field is broken and fix it. Use when a deploy or release failed, the app shows errors or does not load, the user wants logs or the app's status, or needs to put the app in maintenance or roll back.
 ---
 
-# Troubleshoot a Small Field app
+# Troubleshoot an app on Small Field
 
 `read_doc` `logs-and-releases` first; it explains releases, logs and rollback. Use `maintenance`
 for the maintenance page and `limits` when something looks capped.
@@ -12,7 +12,7 @@ for the maintenance page and `limits` when something looks capped.
 
 1. `get_project` with the project: the latest release, its status and the web address.
 2. If the release `failed`, `get_release` with its id shows the error. A `smallfield.json (at ...)`
-   error names the field: fix it with the `smallfield-json` skill.
+   error names the field: fix it with the `manifest` skill.
 3. `get_logs` with `project` and `component` shows what the app printed.
 4. Match the error to a doc page and read it before changing code. Usual causes:
    - The server does not listen where Small Field expects: `read_doc` `smallfield-json`.

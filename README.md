@@ -4,7 +4,7 @@ Deploy and manage your Small Field apps from Claude or ChatGPT. The plugin conne
 to the Small Field MCP server and adds four skills:
 
 - `docs`: answer a Small Field question from the docs.
-- `smallfield-json`: write or fix the `smallfield.json` manifest.
+- `manifest`: write or fix the `smallfield.json` manifest.
 - `deploy`: deploy the current repo, then set secrets, run a job, promote or roll back.
 - `troubleshoot`: a failed release, logs, maintenance and rollback.
 
